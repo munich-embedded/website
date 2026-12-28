@@ -46,6 +46,13 @@ title = "Meetups"
 entities = [
     { name = "Zephyr Project Meetup", url = "https://www.zephyrproject.org/event/zephyr-project-meetup-november-20-2025-garching-munich-germany/", description = "Lokale Community für das Zephyr-RTOS-Projekt.", address = "Friedrich-Ludwig-Bauer-Straße 3, 85748 Garching bei München" , lat = 48.2650, lon = 11.6610 }
 ]
+
+[[extra.groups]]
+title = "Messen / Konferenzen"
+entities = [
+    { name = "electronica", url = "https://electronica.de/", description = "Weltleitmesse und Konferenz der Elektronik.", address = "Am Messesee 2, 81829 München" , lat = 48.1346, lon = 11.6927 },
+    { name = "embedded world", url = "https://www.embedded-world.de/", description = "Weltleitmesse und Konferenz für Embedded-Systeme.", address = "Messezentrum 1, 90471 Nürnberg" , lat = 49.4169, lon = 11.1152 }
+]
 +++
 
 Sammlung von Unternehmen in und um München, die im Embedded Bereich aktiv sind. Ohne Anspruch auf Vollständigkeit.\
