@@ -17,6 +17,7 @@ entities = [
 title = "Mittelstand / KMU"
 entities = [
     { name = "Alpitronic", url = "https://www.alpitronic.it/", description = "Hochleistungsladetechnik für Elektromobilität.", address = "Alte Landstraße 29, 85521 Ottobrunn" , lat = 48.0746, lon = 11.6522 },
+    { name = "Auterion", url = "https://auterion.com/", description = "Betriebssystem, Avionik und Softwareplattform für autonome Drohnen und Robotik.", address = "Centa-Hafenbrädl-Straße 61, 81249 München" , lat = 48.1357, lon = 11.4078 },
     { name = "Codasip", url = "https://codasip.com/", description = "Führender Anbieter von RISC-V-Prozessor-IP.", address = "Paul-Gerhardt-Allee 50, 81245 München" , lat = 48.1539, lon = 11.4788 },
     { name = "Helsing", url = "https://helsing.ai/", description = "KI-Unternehmen für Verteidigung und nationale Sicherheit.", address = "Mühldorfstraße 8, 81671 München" , lat = 48.1280, lon = 11.6100 },
     { name = "Isar Aerospace", url = "https://www.isaraerospace.com/", description = "Flexibler und nachhaltiger Zugang zum Weltraum für kleine und mittlere Satelliten.", address = "Caroline-Herschel-Straße 2, 85521 Ottobrunn" , lat = 48.0527, lon = 11.6603 },
